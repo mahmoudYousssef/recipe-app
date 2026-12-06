@@ -22,7 +22,7 @@ function AllRecipes() {
       <div className="cards-wrapper">
         {recipes?.map((recipe) => (
           <div key={recipe._id} className="recipe-card">
-            <img className='w-100' src={`${API_URL}/public/images/${recipe.coverImage}`} alt={recipe.title} />
+            <img className='w-100' src={recipe.coverImage?.startsWith("http") ? recipe.coverImage : `${API_URL}/public/images/${recipe.coverImage}`} alt={recipe.title} />
             <h4>{recipe?.title}</h4>
             <p>{recipe?.ingredients}</p>
             <small>{recipe?.instructions}</small>

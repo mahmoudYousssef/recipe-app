@@ -43,7 +43,7 @@ function MyRecipes() {
             <div className="recipe-card" key={recipe._id}>
               <img 
                 className='w-100' 
-                src={`${API_URL}/public/images/${recipe.coverImage}`} 
+                src={recipe.coverImage?.startsWith("http") ? recipe.coverImage : `${API_URL}/public/images/${recipe.coverImage}`} 
                 alt={recipe.title} 
               />
               <h4 className='mt-4'>{recipe.title}</h4>
