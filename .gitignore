@@ -1,1 +1,24 @@
-/package-lock.json
+# dependencies
+node_modules/
+
+# environment files (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# build output
+dist/
+dist-ssr/
+build/
+
+# logs
+*.log
+npm-debug.log*
+
+# editor and OS files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.swp
