@@ -24,7 +24,7 @@ function AllRecipes() {
           <div key={recipe._id} className="recipe-card">
             <img className='w-100' src={recipe.coverImage?.startsWith("http") ? recipe.coverImage : `${API_URL}/public/images/${recipe.coverImage}`} alt={recipe.title} />
             <h4>{recipe?.title}</h4>
-            <p>{recipe?.ingredients}</p>
+            <p>{Array.isArray(recipe?.ingredients) ? recipe.ingredients.join(", ") : recipe?.ingredients}</p>
             <small>{recipe?.instructions}</small>
             <div className="icons">
               <HiHeart/>

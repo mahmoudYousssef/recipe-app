@@ -47,7 +47,7 @@ function MyRecipes() {
                 alt={recipe.title} 
               />
               <h4 className='mt-4'>{recipe.title}</h4>
-              <p>{recipe.ingredients}</p>
+              <p>{Array.isArray(recipe.ingredients) ? recipe.ingredients.join(", ") : recipe.ingredients}</p>
               <HiHeart className='icons' />
               <div className="mt-2 icons-down ">
                 <a href={`/EditRecipe/${recipe._id}`}>
