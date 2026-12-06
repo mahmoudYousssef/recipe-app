@@ -1,5 +1,7 @@
 # Recipe App
 
+Live demo: https://recipe-app-web-nine.vercel.app
+
 A full-stack recipe manager. Users can sign up, publish recipes with a cover photo, browse what everyone else has posted, and edit or delete the recipes they own.
 
 Built as a learning project with the MERN stack (MongoDB, Express, React, Node), then cleaned up into a conventional `backend/` + `frontend/` layout.
